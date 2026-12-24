@@ -32,7 +32,7 @@ const PORTFOLIO_PROJECTS = [
     techNote: 'Frontend uses HTML/CSS/JS; prototype backend in Python Flask with relational database layer.',
     image: 'assets/nala-ai-cover.svg',
     liveUrl: '',
-    githubUrl: 'https://github.com/Hrishirdy?tab=repositories',
+    githubUrl: 'https://github.com/Hrishirdy/nala-ai',
     theme: {
       gradient: 'from-emerald-500/30 via-teal-500/20 to-cyan-500/25 dark:from-emerald-950/95 dark:via-teal-950/85 dark:to-slate-950',
       accentText: 'text-emerald-700 dark:text-emerald-300',
@@ -68,7 +68,7 @@ const PORTFOLIO_PROJECTS = [
     techNote: 'Team Hexcore (Sriram, Hrishikesh, Joshnavi, Ananya) · Game Jam Hyderabad 2026 · Evolved from a 2D Phaser 3 prototype to a 3D Three.js open-world game.',
     image: 'assets/god-seed-poster.png',
     liveUrl: '',
-    githubUrl: 'https://github.com/Hrishirdy?tab=repositories',
+    githubUrl: 'https://github.com/Hrishirdy/god-seed',
     theme: {
       gradient: 'from-amber-500/25 via-emerald-900/20 to-slate-900 dark:from-amber-950/90 dark:via-emerald-950/75 dark:to-slate-950',
       accentText: 'text-amber-700 dark:text-amber-300',
@@ -104,7 +104,7 @@ const PORTFOLIO_PROJECTS = [
     techNote: '',
     image: 'assets/visage-ai-cover.svg',
     liveUrl: '',
-    githubUrl: 'https://github.com/Hrishirdy?tab=repositories',
+    githubUrl: 'https://github.com/Hrishirdy/visage-ai',
     theme: {
       gradient: 'from-violet-500/25 via-purple-500/20 to-fuchsia-500/25 dark:from-violet-950/95 dark:via-slate-900 dark:to-purple-950/85',
       accentText: 'text-violet-700 dark:text-violet-300',
@@ -174,7 +174,7 @@ const PORTFOLIO_PROJECTS = [
     techNote: '',
     image: 'assets/kisan-ai-cover.svg',
     liveUrl: '',
-    githubUrl: 'https://github.com/Hrishirdy?tab=repositories',
+    githubUrl: 'https://github.com/Hrishirdy/kisan-ai',
     theme: {
       gradient: 'from-cyan-500/20 via-teal-500/15 to-emerald-500/15 dark:from-cyan-950/90 dark:via-teal-950/75 dark:to-slate-900',
       accentText: 'text-cyan-700 dark:text-cyan-300',
@@ -210,7 +210,7 @@ const PORTFOLIO_PROJECTS = [
     techNote: 'Smart Building Automation & Monitoring System (SBAMS).',
     image: 'assets/sbams-cover.svg',
     liveUrl: '',
-    githubUrl: 'https://github.com/Hrishirdy?tab=repositories',
+    githubUrl: 'https://github.com/Hrishirdy/sbams',
     theme: {
       gradient: 'from-sky-500/20 via-indigo-500/15 to-blue-500/20 dark:from-sky-950/85 dark:via-slate-900 dark:to-indigo-950/75',
       accentText: 'text-sky-700 dark:text-sky-300',
