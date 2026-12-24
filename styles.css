@@ -1,0 +1,337 @@
+/* ==========================================================================
+   CUSTOM STYLES & SUBTLE ANIMATIONS
+   Pairs with Tailwind CSS utility classes in index.html.
+========================================================================== */
+
+/* Subtle dot-grid texture behind content */
+.bg-grid {
+  background-image:
+    radial-gradient(rgba(99, 102, 241, 0.22) 1px, transparent 1px),
+    linear-gradient(to right, rgba(100, 116, 139, 0.09) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(100, 116, 139, 0.09) 1px, transparent 1px);
+  background-size: 28px 28px, 56px 56px, 56px 56px;
+  mask-image: radial-gradient(ellipse 85% 65% at 50% 0%, #000 55%, transparent 100%);
+  -webkit-mask-image: radial-gradient(ellipse 85% 65% at 50% 0%, #000 55%, transparent 100%);
+}
+
+/* Soft ambient aurora drift */
+@keyframes auroraDrift {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(24px, -18px, 0) scale(1.06);
+  }
+}
+
+.aurora-blob {
+  animation: auroraDrift 14s ease-in-out infinite;
+}
+
+.aurora-blob-slow {
+  animation: auroraDrift 20s ease-in-out infinite reverse;
+}
+
+/* Oversized translucent rank watermark on top-3 project cards */
+.rank-watermark {
+  font-family: "Space Grotesk", sans-serif;
+  line-height: 0.85;
+  letter-spacing: -0.05em;
+  user-select: none;
+  pointer-events: none;
+}
+
+/* Sticky navbar frosted state on scroll */
+#navbar.scrolled {
+  border-color: rgba(226, 232, 240, 0.8);
+  background-color: rgba(248, 250, 252, 0.82);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+.dark #navbar.scrolled {
+  border-color: rgba(30, 41, 59, 0.85);
+  background-color: rgba(5, 8, 16, 0.82);
+}
+
+/* Active navigation link highlight */
+.nav-link.active {
+  color: #4f46e5;
+  background-color: rgba(99, 102, 241, 0.1);
+}
+
+.dark .nav-link.active {
+  color: #a5b4fc;
+  background-color: rgba(99, 102, 241, 0.16);
+}
+
+/* Reusable skill badge */
+.skill-badge {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 0.5rem;
+  border: 1px solid rgba(148, 163, 184, 0.35);
+  background-color: rgba(241, 245, 249, 0.8);
+  padding: 0.3rem 0.65rem;
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: #334155;
+  transition: border-color 0.2s ease, color 0.2s ease, background-color 0.2s ease;
+}
+
+.dark .skill-badge {
+  border-color: rgba(51, 65, 85, 0.9);
+  background-color: rgba(15, 23, 42, 0.85);
+  color: #cbd5e1;
+}
+
+.skill-badge:hover {
+  border-color: rgba(99, 102, 241, 0.6);
+  color: #4f46e5;
+}
+
+.dark .skill-badge:hover {
+  border-color: rgba(129, 140, 248, 0.6);
+  color: #a5b4fc;
+}
+
+/* Project category filter buttons */
+.filter-btn {
+  border-radius: 0.75rem;
+  padding: 0.42rem 0.78rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  white-space: nowrap;
+  color: #475569;
+  transition: all 0.2s ease;
+}
+
+.dark .filter-btn {
+  color: #94a3b8;
+}
+
+.filter-btn:hover {
+  color: #0f172a;
+}
+
+.dark .filter-btn:hover {
+  color: #ffffff;
+}
+
+.filter-btn.active {
+  background-color: #4f46e5;
+  color: #ffffff;
+  box-shadow: 0 4px 12px -2px rgba(79, 70, 229, 0.4);
+}
+
+/* Social pills in Contact section */
+.social-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  border-radius: 0.75rem;
+  border: 1px solid rgba(203, 213, 225, 0.9);
+  background-color: rgba(255, 255, 255, 0.8);
+  padding: 0.55rem 0.95rem;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: #334155;
+  transition: all 0.2s ease;
+}
+
+.dark .social-pill {
+  border-color: rgba(30, 41, 59, 1);
+  background-color: rgba(15, 23, 42, 0.7);
+  color: #e2e8f0;
+}
+
+.social-pill:hover {
+  border-color: rgba(99, 102, 241, 0.65);
+  color: #4f46e5;
+  transform: translateY(-1px);
+}
+
+.dark .social-pill:hover {
+  color: #a5b4fc;
+}
+
+/* Contact form inputs */
+.form-input {
+  width: 100%;
+  border-radius: 0.85rem;
+  border: 1px solid rgba(203, 213, 225, 1);
+  background-color: rgba(248, 250, 252, 0.85);
+  padding: 0.72rem 0.95rem;
+  font-size: 0.9rem;
+  color: #0f172a;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+.dark .form-input {
+  border-color: rgba(51, 65, 85, 1);
+  background-color: rgba(9, 13, 22, 0.85);
+  color: #f1f5f9;
+}
+
+.form-input::placeholder {
+  color: #94a3b8;
+}
+
+.form-input:focus {
+  outline: none;
+  border-color: #6366f1;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.18);
+}
+
+.form-input.invalid {
+  border-color: #e11d48;
+  box-shadow: 0 0 0 3px rgba(225, 29, 72, 0.12);
+}
+
+/* Scroll-reveal subtle entrance animation */
+.reveal {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1),
+              transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Project card animation when filtering */
+.project-card {
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+              border-color 0.28s ease,
+              box-shadow 0.28s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-4px);
+}
+
+/* Subtle animated gradient ring around About monogram */
+@keyframes ringSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.monogram-ring {
+  background: conic-gradient(from 0deg, #6366f1, #06b6d4, #10b981, #a855f7, #6366f1);
+  animation: ringSpin 10s linear infinite;
+}
+
+/* Interactive mouse-tracking spotlight glow on featured cards */
+.spotlight-card {
+  position: relative;
+  overflow: hidden;
+}
+
+.spotlight-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.35s ease;
+  background: radial-gradient(
+    360px circle at var(--mouse-x, 50%) var(--mouse-y, 50%),
+    rgba(99, 102, 241, 0.14),
+    transparent 60%
+  );
+  z-index: 1;
+}
+
+.dark .spotlight-card::before {
+  background: radial-gradient(
+    380px circle at var(--mouse-x, 50%) var(--mouse-y, 50%),
+    rgba(129, 140, 248, 0.16),
+    transparent 62%
+  );
+}
+
+.spotlight-card:hover::before {
+  opacity: 1;
+}
+
+/* Back-to-top visible state */
+#back-to-top.show {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateY(0);
+}
+
+/* Toast visible state */
+#toast.show {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translate(-50%, 0);
+}
+
+/* Modal pop animation */
+#project-modal.open {
+  display: flex;
+}
+
+#project-modal.open .modal-panel {
+  animation: modalIn 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@keyframes modalIn {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* Custom sleek scrollbar */
+::-webkit-scrollbar {
+  width: 9px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: rgba(148, 163, 184, 0.4);
+  border-radius: 9999px;
+  border: 2px solid transparent;
+  background-clip: content-box;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: rgba(99, 102, 241, 0.65);
+}
+
+/* Respect user's reduced motion preference */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto !important;
+  }
+  .reveal {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+  .aurora-blob,
+  .aurora-blob-slow,
+  .monogram-ring,
+  .project-card,
+  .skill-card,
+  .modal-panel {
+    animation: none !important;
+    transition: none !important;
+  }
+  .spotlight-card::before {
+    display: none !important;
+  }
+}

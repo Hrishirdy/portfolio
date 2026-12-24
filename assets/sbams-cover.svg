@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380" width="800" height="380" fill="none">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="50%" r="58%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.32" />
+      <stop offset="52%" stop-color="#4f46e5" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#050810" stop-opacity="1" />
+    </radialGradient>
+    <linearGradient id="tower" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1e3a5f" />
+      <stop offset="100%" stop-color="#091322" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="380" fill="#050810" />
+  <rect width="800" height="380" fill="url(#bg)" />
+
+  <!-- Ground horizon -->
+  <line x1="120" y1="292" x2="680" y2="292" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="2" />
+
+  <!-- Side tower left -->
+  <rect x="220" y="150" width="90" height="142" rx="6" fill="url(#tower)" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1.5" />
+  <g fill="#7dd3fc" fill-opacity="0.55">
+    <rect x="238" y="170" width="18" height="12" rx="2" /><rect x="272" y="170" width="18" height="12" rx="2" />
+    <rect x="238" y="198" width="18" height="12" rx="2" /><rect x="272" y="198" width="18" height="12" rx="2" fill-opacity="0.22" />
+    <rect x="238" y="226" width="18" height="12" rx="2" /><rect x="272" y="226" width="18" height="12" rx="2" />
+  </g>
+
+  <!-- Main smart building center -->
+  <rect x="328" y="72" width="144" height="220" rx="8" fill="url(#tower)" stroke="#60a5fa" stroke-opacity="0.65" stroke-width="2" />
+  <g fill="#38bdf8" fill-opacity="0.72">
+    <rect x="348" y="96" width="24" height="14" rx="2" /><rect x="388" y="96" width="24" height="14" rx="2" /><rect x="428" y="96" width="24" height="14" rx="2" />
+    <rect x="348" y="126" width="24" height="14" rx="2" fill-opacity="0.28" /><rect x="388" y="126" width="24" height="14" rx="2" /><rect x="428" y="126" width="24" height="14" rx="2" />
+    <rect x="348" y="156" width="24" height="14" rx="2" /><rect x="388" y="156" width="24" height="14" rx="2" fill="#818cf8" /><rect x="428" y="156" width="24" height="14" rx="2" />
+    <rect x="348" y="186" width="24" height="14" rx="2" /><rect x="388" y="186" width="24" height="14" rx="2" /><rect x="428" y="186" width="24" height="14" rx="2" fill-opacity="0.28" />
+    <rect x="348" y="216" width="24" height="14" rx="2" /><rect x="388" y="216" width="24" height="14" rx="2" /><rect x="428" y="216" width="24" height="14" rx="2" />
+  </g>
+  <rect x="384" y="254" width="32" height="38" rx="3" fill="#0f172a" stroke="#60a5fa" stroke-opacity="0.55" />
+
+  <!-- Side tower right -->
+  <rect x="490" y="132" width="90" height="160" rx="6" fill="url(#tower)" stroke="#818cf8" stroke-opacity="0.4" stroke-width="1.5" />
+  <g fill="#a5b4fc" fill-opacity="0.55">
+    <rect x="508" y="154" width="18" height="12" rx="2" /><rect x="542" y="154" width="18" height="12" rx="2" />
+    <rect x="508" y="182" width="18" height="12" rx="2" /><rect x="542" y="182" width="18" height="12" rx="2" />
+    <rect x="508" y="210" width="18" height="12" rx="2" fill-opacity="0.2" /><rect x="542" y="210" width="18" height="12" rx="2" />
+  </g>
+
+  <!-- Telemetry signal arcs -->
+  <path d="M400 72V48" stroke="#38bdf8" stroke-width="2" />
+  <circle cx="400" cy="46" r="4" fill="#7dd3fc" />
+  <path d="M380 46A20 20 0 0 1 420 46" stroke="#38bdf8" stroke-opacity="0.5" stroke-width="1.5" fill="none" />
+  <path d="M366 46A34 34 0 0 1 434 46" stroke="#818cf8" stroke-opacity="0.35" stroke-width="1.5" fill="none" />
+
+  <text x="400" y="324" text-anchor="middle" fill="#93c5fd" fill-opacity="0.92" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" font-weight="600" letter-spacing="4">SMART BUILDING TELEMETRY</text>
+</svg>

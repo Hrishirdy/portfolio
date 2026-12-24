@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380" width="800" height="380" fill="none">
+  <defs>
+    <radialGradient id="kg" cx="50%" cy="48%" r="55%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.34" />
+      <stop offset="50%" stop-color="#10b981" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#050810" stop-opacity="1" />
+    </radialGradient>
+    <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#34d399" />
+      <stop offset="100%" stop-color="#0f766e" />
+    </linearGradient>
+    <linearGradient id="laser" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0" />
+      <stop offset="50%" stop-color="#22d3ee" stop-opacity="0.65" />
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="380" fill="#050810" />
+  <rect width="800" height="380" fill="url(#kg)" />
+
+  <!-- Diagnostic rings -->
+  <circle cx="400" cy="180" r="128" stroke="#22d3ee" stroke-opacity="0.15" stroke-dasharray="6 8" />
+
+  <!-- Stylized leaf silhouette -->
+  <path d="M315 260C308 170 368 95 495 85C495 215 418 282 315 260Z" fill="url(#leaf)" fill-opacity="0.72" stroke="#6ee7b7" stroke-width="2" />
+  <path d="M300 278C345 225 405 162 480 100" stroke="#ccfbf1" stroke-opacity="0.75" stroke-width="2.5" stroke-linecap="round" />
+  <path d="M372 204L355 158M408 172L395 130M408 172L448 184M372 204L412 222" stroke="#99f6e4" stroke-opacity="0.55" stroke-width="1.8" stroke-linecap="round" />
+
+  <!-- Optical scanning reticle & beam -->
+  <rect x="270" y="160" width="260" height="24" fill="url(#laser)" />
+  <line x1="270" y1="172" x2="530" y2="172" stroke="#67e8f9" stroke-width="1.8" />
+  <circle cx="410" cy="172" r="24" stroke="#67e8f9" stroke-width="2" stroke-dasharray="4 3" />
+  <path d="M275 88H305M275 88V118M525 88H495M525 88V118M275 274H305M275 274V244M525 274H495M525 274V244" stroke="#22d3ee" stroke-width="2.5" stroke-linecap="round" />
+
+  <text x="400" y="324" text-anchor="middle" fill="#67e8f9" fill-opacity="0.92" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" font-weight="600" letter-spacing="4">LEAF DISEASE VISION SCAN</text>
+</svg>

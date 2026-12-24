@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" width="800" height="520" fill="none">
+  <defs>
+    <radialGradient id="g1" cx="50%" cy="46%" r="58%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.34" />
+      <stop offset="52%" stop-color="#0d9488" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#050810" stop-opacity="1" />
+    </radialGradient>
+    <linearGradient id="scan" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0" />
+      <stop offset="50%" stop-color="#34d399" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="bowl" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1e293b" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#34d399" fill-opacity="0.14" />
+    </pattern>
+  </defs>
+  <rect width="800" height="520" fill="#050810" />
+  <rect width="800" height="520" fill="url(#g1)" />
+  <rect width="800" height="520" fill="url(#dots)" />
+
+  <!-- Subtle concentric radar rings -->
+  <circle cx="400" cy="255" r="205" stroke="#34d399" stroke-opacity="0.10" stroke-dasharray="6 8" />
+  <circle cx="400" cy="255" r="150" stroke="#2dd4bf" stroke-opacity="0.16" />
+
+  <!-- Holographic vision frame corners -->
+  <path d="M185 110H225M185 110V150" stroke="#34d399" stroke-width="2.5" stroke-linecap="round" />
+  <path d="M615 110H575M615 110V150" stroke="#34d399" stroke-width="2.5" stroke-linecap="round" />
+  <path d="M185 405H225M185 405V365" stroke="#34d399" stroke-width="2.5" stroke-linecap="round" />
+  <path d="M615 405H575M615 405V365" stroke="#34d399" stroke-width="2.5" stroke-linecap="round" />
+
+  <!-- Central ingredient dish / vision canvas -->
+  <circle cx="400" cy="255" r="108" fill="url(#bowl)" stroke="#34d399" stroke-opacity="0.35" stroke-width="2" />
+  <circle cx="400" cy="255" r="88" fill="#09131c" stroke="#14b8a6" stroke-opacity="0.22" />
+
+  <!-- Stylized ingredient elements inside detection zone -->
+  <circle cx="364" cy="236" r="26" fill="#ef4444" fill-opacity="0.88" />
+  <path d="M364 210C360 202 368 197 372 204" stroke="#22c55e" stroke-width="3" stroke-linecap="round" />
+  <circle cx="436" cy="232" r="22" fill="#f59e0b" fill-opacity="0.85" />
+  <path d="M398 286C372 268 370 236 400 220C430 236 428 268 398 286Z" fill="#10b981" fill-opacity="0.85" />
+  <path d="M398 228V280" stroke="#d1fae5" stroke-opacity="0.65" stroke-width="2" />
+  <circle cx="445" cy="282" r="16" fill="#84cc16" fill-opacity="0.8" />
+  <circle cx="355" cy="286" r="14" fill="#fb923c" fill-opacity="0.82" />
+
+  <!-- AI Bounding boxes + confidence nodes -->
+  <rect x="330" y="200" width="68" height="68" rx="8" stroke="#34d399" stroke-width="1.5" stroke-dasharray="4 3" />
+  <rect x="408" y="204" width="56" height="56" rx="8" stroke="#2dd4bf" stroke-width="1.5" stroke-dasharray="4 3" />
+  <rect x="372" y="216" width="54" height="76" rx="8" stroke="#6ee7b7" stroke-width="1.5" />
+
+  <!-- Horizontal scan glow bar -->
+  <rect x="195" y="246" width="410" height="22" fill="url(#scan)" />
+  <line x1="195" y1="257" x2="605" y2="257" stroke="#6ee7b7" stroke-opacity="0.7" stroke-width="1.5" />
+
+  <!-- Floating AI recipe output pills (minimal UI chrome, no heavy text) -->
+  <rect x="520" y="138" width="128" height="40" rx="12" fill="#0b1520" fill-opacity="0.9" stroke="#34d399" stroke-opacity="0.45" />
+  <circle cx="542" cy="158" r="7" fill="#10b981" />
+  <rect x="558" y="151" width="70" height="5" rx="2.5" fill="#d1fae5" fill-opacity="0.8" />
+  <rect x="558" y="161" width="46" height="4" rx="2" fill="#6ee7b7" fill-opacity="0.45" />
+
+  <rect x="150" y="328" width="136" height="40" rx="12" fill="#0b1520" fill-opacity="0.9" stroke="#2dd4bf" stroke-opacity="0.45" />
+  <circle cx="172" cy="348" r="7" fill="#14b8a6" />
+  <rect x="188" y="341" width="78" height="5" rx="2.5" fill="#ccfbf1" fill-opacity="0.8" />
+  <rect x="188" y="351" width="52" height="4" rx="2" fill="#5eead4" fill-opacity="0.45" />
+
+  <!-- Connection lines -->
+  <path d="M464 218L520 158" stroke="#34d399" stroke-opacity="0.55" stroke-width="1.5" stroke-dasharray="3 4" />
+  <path d="M332 290L286 348" stroke="#2dd4bf" stroke-opacity="0.55" stroke-width="1.5" stroke-dasharray="3 4" />
+
+  <circle cx="520" cy="158" r="3" fill="#6ee7b7" />
+  <circle cx="286" cy="348" r="3" fill="#5eead4" />
+
+  <!-- Corner label -->
+  <text x="400" y="468" text-anchor="middle" fill="#6ee7b7" fill-opacity="0.82" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="4">AI IMAGE → RECIPE PIPELINE</text>
+</svg>

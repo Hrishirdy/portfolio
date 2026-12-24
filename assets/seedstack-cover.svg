@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380" width="800" height="380" fill="none">
+  <defs>
+    <radialGradient id="sg" cx="50%" cy="55%" r="60%">
+      <stop offset="0%" stop-color="#84cc16" stop-opacity="0.32" />
+      <stop offset="50%" stop-color="#10b981" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#050810" stop-opacity="1" />
+    </radialGradient>
+    <linearGradient id="route" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f59e0b" />
+      <stop offset="50%" stop-color="#84cc16" />
+      <stop offset="100%" stop-color="#10b981" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="380" fill="#050810" />
+  <rect width="800" height="380" fill="url(#sg)" />
+
+  <!-- Subtle terraced field curves -->
+  <path d="M0 280Q200 220 400 265T800 245V380H0Z" fill="#0d261a" fill-opacity="0.85" />
+  <path d="M0 296Q220 250 440 288T800 274V380H0Z" fill="#133322" fill-opacity="0.9" />
+  <path d="M0 348Q260 322 500 352T800 338" stroke="#84cc16" stroke-opacity="0.22" stroke-width="1.5" />
+
+  <!-- Route network arcs connecting farmer -> hub -> vendor -->
+  <path d="M165 200Q320 68 410 162" stroke="url(#route)" stroke-width="3" stroke-dasharray="6 6" />
+  <path d="M410 162Q535 60 645 186" stroke="url(#route)" stroke-width="3" />
+
+  <!-- Farmer node -->
+  <circle cx="165" cy="200" r="34" fill="#111f18" stroke="#f59e0b" stroke-width="2.5" />
+  <path d="M165 217V191M165 195C156 191 152 183 156 177C162 179 166 185 165 195ZM165 199C173 194 178 187 175 181C169 183 165 190 165 199Z" stroke="#fbbf24" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+
+  <!-- AI Hub node -->
+  <circle cx="410" cy="162" r="42" fill="#0d1d1a" stroke="#84cc16" stroke-width="2.5" />
+  <circle cx="410" cy="162" r="54" stroke="#84cc16" stroke-opacity="0.22" stroke-dasharray="4 6" />
+  <path d="M396 171L404 158L414 165L426 147" stroke="#bef264" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+
+  <!-- Vendor node -->
+  <circle cx="645" cy="186" r="34" fill="#0b1e1c" stroke="#10b981" stroke-width="2.5" />
+  <path d="M631 186H659V201H631V186ZM628 186L633 174H657L662 186" stroke="#34d399" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+
+  <text x="400" y="324" text-anchor="middle" fill="#bef264" fill-opacity="0.92" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" font-weight="600" letter-spacing="4">DIRECT FARM → VENDOR ROUTE</text>
+</svg>
